@@ -2,3 +2,6 @@
 .env
 .vscode
 chatbot.db
+AgenticLangGraph/.env
+AgenticLangGraph/__pycache__
+AgenticLangGraph/.venv
